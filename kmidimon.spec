@@ -7,6 +7,8 @@ Group:		Sound
 Url:		https://kmidimon.sourceforge.io/index.shtml
 Source0:	https://github.com/pedrolcl/kmidimon/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:		cmake >= 3.16
+BuildRequires:		make
+BuildRequires:		clang
 BuildRequires:		desktop-file-utils
 BuildRequires:		gettext
 BuildRequires:		gzip-utils
