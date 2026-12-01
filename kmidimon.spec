@@ -1,11 +1,11 @@
 Summary:		QT MIDI Monitor for ALSA Sequencer
 Name:		kmidimon
-Version:		1.4.1
+Version:		1.4.2
 Release:		1
 License:		GPLv2+
 Group:		Sound
 Url:		https://kmidimon.sourceforge.io/index.shtml
-Source0:	http://sourceforge.net/projects/kmidimon/files/%{version}/%{name}-%{version}.tar.bz2
+Source0:	https://github.com/pedrolcl/kmidimon/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:		cmake >= 3.16
 BuildRequires:		desktop-file-utils
 BuildRequires:		gettext
