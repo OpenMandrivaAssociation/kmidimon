@@ -2,13 +2,14 @@ Summary:		QT MIDI Monitor for ALSA Sequencer
 Name:		kmidimon
 Version:		1.4.2
 Release:		1
-License:		GPLv2+
+License:		GPL-2.0-or-later
 Group:		Sound
 Url:		https://kmidimon.sourceforge.io/index.shtml
 Source0:	https://github.com/pedrolcl/kmidimon/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:		cmake >= 3.16
 BuildRequires:		make
 BuildRequires:		clang
+#BuildRequires:		pandoc
 BuildRequires:		desktop-file-utils
 BuildRequires:		gettext
 BuildRequires:		gzip-utils
@@ -21,6 +22,7 @@ BuildRequires:		pkgconfig(Qt6Core) >= 6.2
 BuildRequires:		pkgconfig(Qt6Core5Compat)
 BuildRequires:		pkgconfig(Qt6Gui)
 BuildRequires:		pkgconfig(Qt6Widgets)
+BuildRequires:		pkgconfig(vulkan)
 BuildRequires:		pkgconfig(x11)
 
 %description
